@@ -20,17 +20,26 @@ A conforming implementation *SHALL* support the https://github.com/CesiumGS/glTF
 
 A conforming implementation *SHALL* implement the coordinate reference system requirements of the specification.
 
-==== Requirement 1: Support of both Locally-Referenced and Globally-Referenced Tilesets
+==== Requirement 1: Support of Locally-Referenced Tilesets
 
-A conforming implementation *MAY* support both locally-referenced and globally-referenced tilesets.
+A conforming implementation *SHALL* support locally-referenced tilesets.
 
-==== Requirement 2: Support Locally-Referenced Tilesets
+[NOTE]
+.Informative
+====
+A locally-referenced tileset is a tileset that does not use the https://github.com/CesiumGS/glTF/tree/3d-tiles-2.0/extensions/2.1/Vendor/EXT_geospatial_crs/README.md[EXT_geospatial_crs] glTF Extensions. A locally referenced tileset uses the glTF Y-up coordinate reference system in its tile content. A locally-referenced tileset does not use the https://github.com/CesiumGS/glTF/tree/3d-tiles-2.0/extensions/2.1/Vendor/EXT_georeference/README.md[EXT_georeference] glTF extension in its tile content. Applications *MAY* choose to offer application-specific ways for applying additional transforms to each tileset.
+====
 
-A conforming locally-referenced tileset *SHALL* support use of a local coordinate reference system. Tilesets using a local coordinate reference system *SHALL NOT* use the https://github.com/CesiumGS/glTF/tree/3d-tiles-2.0/extensions/2.1/Vendor/EXT_geospatial_crs/README.md[EXT_geospatial_crs] or https://github.com/CesiumGS/glTF/tree/3d-tiles-2.0/extensions/2.1/Vendor/EXT_georeference/README.md[EXT_georeference] glTF Extensions.
+==== Requirement 2: Support Globally-Referenced Tilesets
 
-==== Requirement 3: Support Globally-Referenced Tilesets 
+A conforming implementation *SHALL* support globally-referenced tilesets.
 
-A conforming globally-referenced tileset *SHOULD* support use of a global coordinate reference system. Tilesets using a global coordinate reference system *SHALL* use the https://github.com/CesiumGS/glTF/tree/3d-tiles-2.0/extensions/2.1/Vendor/EXT_geospatial_crs/README.md[EXT_geospatial_crs] glTF Extension.
+[NOTE]
+.Informative
+====
+A globally-referenced tileset is a tileset that uses the https://github.com/CesiumGS/glTF/tree/3d-tiles-2.0/extensions/2.1/Vendor/EXT_geospatial_crs/README.md[EXT_geospatial_crs] glTF Extension, or that has tile content that uses the https://github.com/CesiumGS/glTF/tree/3d-tiles-2.0/extensions/2.1/Vendor/EXT_georeference/README.md[EXT_georeference] glTF extension. 
+====
+
 
 === Conformance Class: Implicit Tiling
 
