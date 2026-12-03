@@ -32,7 +32,7 @@ A locally-referenced tileset is a tileset that does not use the https://github.c
 
 ==== Requirement 2: Support Globally-Referenced Tilesets
 
-A conforming implementation *SHALL* support globally-referenced tilesets.
+A conforming implementation *SHOULD* support globally-referenced tilesets.
 
 [NOTE]
 .Informative
