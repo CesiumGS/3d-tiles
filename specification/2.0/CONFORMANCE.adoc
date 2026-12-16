@@ -22,7 +22,7 @@ A conforming implementation *SHALL* implement the coordinate reference system re
 
 ==== Requirement 1: Support of both Locally-Referenced and Globally-Referenced Tilesets
 
-A conforming implementation *MAY* support both locally-referenced and globally-referenced tilesets.
+A conforming implementation *SHALL* support referenced tilesets and *MAY* support both locally-referenced, *MAY* support globally-referenced tilesets, or *MAY* support both.
 
 ==== Requirement 2: Support Locally-Referenced Tilesets
 
