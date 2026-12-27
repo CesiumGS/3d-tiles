@@ -62,7 +62,7 @@
 
 
 // The structure of the sections is given at 
-// https://www.metanorma.org/author/ogc/authoring-guide/sections-ogc/ and
+// https://www.metanorma.org/flavors/ogc/authoring-guide/sections/ and
 // https://www.metanorma.org/author/ogc/authoring-guide/metanorma-adoc/
 // with subtle differences, but should roughly be
 // - Preliminary sections
